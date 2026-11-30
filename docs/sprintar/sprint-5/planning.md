@@ -62,4 +62,5 @@ I sprint 4 blev 18 av 20 kort klara.
 
 - **TB-79 och TB-82** blev inte klara i sprint 4 och följer med in i sprint 5.
 - **TB-33 Inloggning** görs av två personer, Noah och Adli. I Jira går det bara att ha en ansvarig, så där står Noah.
-- _[fyll i]_
+- **TB-33 Inloggning** ersätter headern X-User-Id (beslut 10) och rör därför alla controllers och anropet till backend i frontend. Den krockar med nästan alla andra kort, så den bör mergas tidigt och de andra mergar in develop efter den.
+- **TB-65 README och demoguide** kan bara skrivas klart när inga fler funktioner tillkommer, alltså sist i sprinten.
