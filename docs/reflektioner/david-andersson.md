@@ -45,7 +45,7 @@ Mina största funktioner var:
 
 Jag gjorde också tre mergefixar (TB-43, TB-58, TB-86) när kort som rörde samma filer krockade, och godkände 20 pull requests från de andra, bland annat inloggningen ([#97](https://github.com/theBANDsoftware/Helpdesk_BANMD/pull/97)) och testerna för behörighetsreglerna ([#91](https://github.com/theBANDsoftware/Helpdesk_BANMD/pull/91)).
 
-_[Din tanke: vilket bidrag är du mest nöjd med, och varför?]_
+Jag är mest nöjd med den gemensamma komponenten för ärendelistorna (TB-68, TB-78). Den är inte den största funktionen, men den gjorde att alla listor ser ut och fungerar likadant, och att nya listor blev enklare att bygga. Jag gillar att förstå hela kedjan, och här städade jag både frontend och listmetoderna i backend.
 
 
 ## 2. Att arbeta agilt
@@ -62,9 +62,9 @@ Retrorna ledde till konkreta ändringar. Efter sprint 1 bestämde vi att allt so
 
 Som Scrum Master i sprint 2 loggade jag standuperna. Som Product Owner i sprint 5 skrev jag sprintmålet, förberedde reviewn och fick ta ställning till fyra beslut om inloggningen tillsammans med gruppen (beslut 16–19).
 
-_[Din tanke: vad fungerade bra med Scrum för er, och vad anpassade ni för att det inte passade?]_
+Det som fungerade bäst var kvällsstandupen. Den var kort, och alla visste vad de andra höll på med, även om vi inte arbetade samtidigt. Det som passade sämst var att vi alla arbetade på olika tider. Scrum utgår från ett team som jobbar tillsammans varje dag, och därför fick vi lägga standupen på kvällen och flytta gränsen för review till fredag kväll.
 
-_[Din tanke: hur hade projektet gått med vattenfall eller Kanban? Tänk på att MVP:n ändrades under projektets gång.]_
+Med vattenfall hade projektet troligen gått sämre. MVP:n växte från 7 till 12 punkter, och inloggningen som var planerad till "Senare" blev klar i sista sprinten. I vattenfall hade kraven låsts tidigt, och de ändringarna hade blivit svåra att få in.
 
 
 ## 3. Planering
@@ -82,9 +82,9 @@ Vi estimerade korten med S, M och L. I sprint 4 blev 18 av 20 kort klara, och i 
 
 När jag skrev TB-84, notiserna, började jag med många acceptanskriterier och fick förenkla dem till fem, eftersom det var en MVP och notiserna bara skulle gälla uppdateringar av ärenden.
 
-_[Din tanke: ge ett exempel på en story som var bra skriven och en som inte var det. Hur märkte ni skillnaden?]_
+En story som var bra skriven var TB-23, att anmäla ett ärende. Det var tydligt vad som skulle fyllas i och vad som skulle hända efteråt, så den var lätt att bygga och testa. Sämre var flera kort som vi skrev med hjälp av AI. AI:n fyllde själv i detaljer som vi egentligen inte ville ha, och det märkte vi först när vi skulle bygga korten.
 
-_[Din tanke: hur väl stämde estimeringen? Var L för notiserna rätt?]_
+Estimeringen stämde ganska bra. De flesta kort blev klara inom sprinten, och L var rätt för notiserna, eftersom de krävde en ny tabell och både backend och frontend.
 
 
 ## 4. Kvalitet och samarbete i teamet
@@ -100,7 +100,7 @@ Definition of Done och gruppkontraktet ändrades flera gånger. Efter retron i s
 
 DoD påverkade mitt eget arbete konkret. Innan TB-84 räknades som klar tog jag bort TODO-kommentarer, uppdaterade `mvp.md`, `database/README.md` och `databasschema.md`, och testade i mobilbredd.
 
-_[Din tanke: beskriv en situation där samarbetet inte fungerade och vad ni gjorde åt det.]_
+Det som fungerade sämst var när flera kort rörde samma filer samtidigt. Då uppstod mergekonflikter, och jag fick göra tre separata mergefixar (TB-43, TB-58, TB-86). Vi löste det genom att prata ihop oss om vem som rörde vilka filer och genom att den som löste konflikten testade att allt fortfarande byggde.
 
 
 ## 5. Git och kodgranskning
@@ -120,7 +120,7 @@ Jag gjorde också misstaget att skapa en branch direkt från `origin/develop`, s
 
 Ingen granskning på GitHub var "Request changes" under hela projektet. Synpunkter gavs som kommentarer eller muntligt.
 
-_[Din tanke: ge ett exempel på en granskning du gjort eller fått som gjorde koden bättre.]_
+Jag kan inte peka på någon enskild granskning som tydligt gjorde koden bättre. Våra granskningar blev mest godkännanden, och det mesta löstes i stället muntligt på standupen. I efterhand tror jag att vi hade fått ut mer av granskningarna om vi hade skrivit kommentarerna direkt i pull requesten.
 
 
 ## 6. AI i arbetet
@@ -145,7 +145,7 @@ Exempel där jag fick rätta AI:
 - Antalet olästa notiser delades mellan användare när man bytte användare, eftersom användaren saknades i cachenyckeln. Det upptäckte jag när jag testade.
 - Jag sade nej till att AI:n skulle testa API:t mot alla användare på egen hand, och kontrollerade det själv i stället.
 
-_[Din tanke: vad har du lärt dig om när AI är användbart och när det inte är det?]_
+AI är bra på standardkod och text, som en ny entitet med controller och tester, eller en README. Men jag måste testa resultatet själv, eftersom felen ofta syns först när man använder appen. AI tar också gärna egna beslut om detaljer som man inte bett om, både i kod och i storys. Därför måste jag vara tydlig med vad jag vill ha och läsa igenom det innan det godkänns.
 
 
 ## 7. Vad jag tar med mig
@@ -156,9 +156,9 @@ _[Din tanke: vad har du lärt dig om när AI är användbart och när det inte �
   Vad har du lärt dig om dig själv som utvecklare i ett team?
 -->
 
-_[Din tanke: vad skulle du göra likadant i nästa projekt?]_
+Jag skulle fortsätta med en branch per kort och pull requests mot en skyddad `develop`. Det gjorde att ingen kunde förstöra `develop` av misstag, och att det alltid gick att se vad som hörde till vilket kort.
 
-_[Din tanke: vad skulle du göra annorlunda? Till exempel hur ni planerade kort som rörde samma filer.]_
+Annorlunda skulle jag ha standups dagtid och mer gemensam arbetstid, så att vi kunde lösa problem tillsammans direkt. Jag skulle också planera kort som rör samma filer så att de görs i ordning i stället för samtidigt, och läsa igenom AI-skrivna storys noggrannare innan de godkänns.
 
-_[Din tanke: vad har du lärt dig om dig själv som utvecklare i ett team?]_
+Om mig själv har jag lärt mig att jag gärna tar helhetsansvar, som mergefixar, beslutslogg och README. Jag vill förstå hela kedjan från databas till frontend, och jag är noggrann med detaljer och testar själv innan något räknas som klart.
 
