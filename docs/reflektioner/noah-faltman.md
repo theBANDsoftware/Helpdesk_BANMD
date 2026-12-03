@@ -25,14 +25,19 @@
 
 ## 1. Mitt bidrag
 
+Jag var Scrum Master i sprint 4 och Product Owner i sprint 2. Resten av tiden arbetade jag som utvecklare i både frontend och backend.
+
+I projektet _Helpdesk_BANMD_ har mitt huvudsakliga fokus varit att skapa en enhetlig och hållbar struktur i frontend, samt att bidra till ett rent och effektivt datalager i backend.
+
+- **Gemensam CSS-arkitektur och designsystem (TB-66, TB-67, TB-70, TB-71):** Jag ersatte utspridda inline-stilar och separata stilmallar med en central `index.css` baserad på design tokens (`:root`-variabler för färger, typografi, avstånd och radier). Genom att utgå från en PC-first-struktur och sätta genomtänkta grundregler direkt på standardelement (`h2`, `h3`, `p`, `a`, `button`, `label`, `input`, `select`, `textarea`, `ul`, `li`, `details`, `time`) fick hela applikationen ett konsekvent uttryck utan onödiga klassnamn.
+- **Responsiv anpassning för mobil och dator:** Jag såg till att layouten fungerar lika bra på mindre skärmar (`<= 47.99rem`) som på dator, bland annat genom fast bottennavigering, staplade vyer, touch-anpassade formulärfält och finjusterade avstånd mellan komponenter.
+- **Backend-städning och kodkvalitet:** Jag granskade och rensade bort oanvända metoder i `TicketRepository` (såsom `findByAssignedToIdOrderByCreatedAtDesc` efter att listningen slagits ihop i `getAllTickets` under TB-78) för att undvika död kod och säkerställa att data hämtas effektivt utan N+1-problem.
+
 <!--
   Vad har du byggt, granskat och ansvarat för? Länka till dina viktigaste pull requests och issues.
   Vilka roller har du haft (Product Owner, Scrum Master, Developer) och under vilka sprintar?
 -->
 
-**Underlag (fakta från Jira och GitHub, skriv om med egna ord):**
-
-- **Roller:** Product Owner i sprint 2 och Scrum Master i sprint 4.
 - **Kort jag ansvarade för:**
   - TB-10 Utkast till databasschema
   - TB-28 Tilldela ett ärende
@@ -46,8 +51,6 @@
   - PR:erna från `develop` till `main` inför reviewerna
 - **Mina pull requests (urval):** [#26](https://github.com/theBANDsoftware/Helpdesk_BANMD/pull/26), [#40](https://github.com/theBANDsoftware/Helpdesk_BANMD/pull/40), [#48](https://github.com/theBANDsoftware/Helpdesk_BANMD/pull/48), [#49](https://github.com/theBANDsoftware/Helpdesk_BANMD/pull/49), [#61](https://github.com/theBANDsoftware/Helpdesk_BANMD/pull/61), [#63](https://github.com/theBANDsoftware/Helpdesk_BANMD/pull/63), [#69](https://github.com/theBANDsoftware/Helpdesk_BANMD/pull/69), [#79](https://github.com/theBANDsoftware/Helpdesk_BANMD/pull/79), [#89](https://github.com/theBANDsoftware/Helpdesk_BANMD/pull/89), [#46](https://github.com/theBANDsoftware/Helpdesk_BANMD/pull/46), [#59](https://github.com/theBANDsoftware/Helpdesk_BANMD/pull/59), [#67](https://github.com/theBANDsoftware/Helpdesk_BANMD/pull/67), [#88](https://github.com/theBANDsoftware/Helpdesk_BANMD/pull/88), [#101](https://github.com/theBANDsoftware/Helpdesk_BANMD/pull/101)
 - **Pull requests jag godkänt:** 31 st, t.ex. [#100](https://github.com/theBANDsoftware/Helpdesk_BANMD/pull/100), [#99](https://github.com/theBANDsoftware/Helpdesk_BANMD/pull/99), [#96](https://github.com/theBANDsoftware/Helpdesk_BANMD/pull/96), [#94](https://github.com/theBANDsoftware/Helpdesk_BANMD/pull/94), [#90](https://github.com/theBANDsoftware/Helpdesk_BANMD/pull/90), [#86](https://github.com/theBANDsoftware/Helpdesk_BANMD/pull/86)
-
-
 
 ## 2. Att arbeta agilt
 
@@ -67,8 +70,6 @@
   - Sprint 3: retron hålls direkt efter reviewn, och tar någon över ett kort flyttas det i Jira direkt.
   - Sprint 4: styla medan man bygger en komponent, och ta bort onödig kod.
 
-
-
 ## 3. Planering
 
 <!--
@@ -82,20 +83,18 @@
 
 - MVP:n hade först 7 punkter och slutade på 12. Prioritet och skärmdumpar kom till i sprint 2, statistik i sprint 3, vanliga frågor i sprint 4 (beslut 15) och notiser i sprint 5 (TB-84).
 - Inloggning med lösenord var planerad till "Senare" men blev klar i sprint 5 (TB-33). 14 av 15 stories blev klara. Kvar är mejl när ett ärende är löst (TB-34).
-- Vi estimerade med S, M och L:
+- Vi estimerade med XS, S, M och L:
 
-  | Sprint | Planerat | Klart |
-  |---|---|---|
-  | 1 | 2 S, 2 M (och 1 S i reserv) | |
-  | 2 | 1 XS, 4 S, 1 M, 1 L | |
-  | 3 | | 8 kort |
-  | 4 | 9 S, 4 M och 5 kort utan storlek | 18 av 20 kort |
-  | 5 | 5 S, 2 M, 2 L | 11 av 11 kort |
+  | Sprint | Planerat                         | Klart         |
+  | ------ | -------------------------------- | ------------- |
+  | 1      | 2 S, 2 M (och 1 S i reserv)      |               |
+  | 2      | 1 XS, 4 S, 1 M, 1 L              |               |
+  | 3      |                                  | 8 kort        |
+  | 4      | 9 S, 4 M och 5 kort utan storlek | 18 av 20 kort |
+  | 5      | 5 S, 2 M, 2 L                    | 11 av 11 kort |
 
 - TB-79 och TB-82 blev inte klara i sprint 4 och följde med in i sprint 5.
 - TB-33 Inloggning bedömdes som L, med en anteckning om att göra en undersökning först, eftersom ingen hade byggt inloggning med Spring Security förut.
-
-
 
 ## 4. Kvalitet och samarbete i teamet
 
@@ -115,8 +114,6 @@
   - 2026-11-08: ingen Jira-nyckel i commits (beslut 12).
 - Fyra godkännanden räcker för en PR till `main` (beslut 13).
 
-
-
 ## 5. Git och kodgranskning
 
 <!--
@@ -133,9 +130,17 @@
 - 80 pull requests mergades under projektet. Ingen granskning på GitHub var "Request changes". Synpunkter gavs som kommentarer eller muntligt.
 - Flera kort rörde samma filer, och vi fick lägga egna kort på mergefixar (TB-43, TB-58, TB-86). Inloggningen (TB-33) ersatte headern `X-User-Id` och krockade med nästan alla kort i sprint 5.
 
-
+## 6. AI i arbetet
 
 ## 6. AI i arbetet
+
+Under projektet har jag använt AI som ett bollplank och effektiviseringsverktyg i både kodning, felsökning och dokumentation – exempelvis för att strukturera om CSS, granska Java-kod och formulera commit-meddelanden, PR-beskrivningar och standup-anteckningar.
+
+- **Exempel där AI hjälpte:** I frontend-arbetet tog jag hjälp av AI för att samla och strukturera upp `index.css` utifrån en _PC-first_-princip med gemensamma design tokens (`:root`-variabler) och standardstilar på vanliga HTML-element (`h2`, `h3`, `button`, `input`, `ul`, `li` m.fl.). AI var också väldigt hjälpsamt för att snabbt hitta orsaken till visuella buggar, som när dubbla marginaler på `.badge` och `.inline-row` gav ett för stort mellanrum i gränssnittet.
+- **Exempel där jag fick rätta eller välja bort AI:s förslag:**
+  1. _CSS-struktur:_ När jag bad om en generell standard för layouten föreslog AI först att införa nya hjälpklasser för `div`-element (som `.box`, `.stack` och `.row`). Det valde jag bort och styrde om till att istället styla rena HTML-taggar direkt så att vi slapp lägga extra klasser överallt i komponenterna.
+  2. _Backend-kort (TicketRepository):_ Utifrån en Jira-beskrivning om N+1-problem föreslog AI först att uppdatera metoden `findByAssignedToIdOrderByCreatedAtDesc` med `@EntityGraph` och `IdDesc`. När jag dubbelkollade `TicketService` såg jag dock att metoden inte användes längre efter en tidigare refaktorering (TB-78), så jag valde istället att ta bort den helt för att slippa död kod.
+- **Vad jag har lärt mig:** AI är som mest användbart när man behöver bolla struktur, skriva om eller städa befintlig kod, felsöka CSS/logik och formulera tydlig dokumentation. Däremot saknar AI helhetsbilden av projektets kontext och vad andra i teamet nyligen ändrat – man måste därför alltid granska förslagen kritiskt, förstå koden själv och verifiera mot den faktiska kodbasen innan man accepterar en lösning.
 
 <!--
   Hur har du använt AI-verktyg under projektet: i kod, planering, kodgranskning eller dokumentation?
@@ -143,14 +148,12 @@
   Vad har du lärt dig om när AI är användbart och när det inte är det?
 -->
 
-
-
 ## 7. Vad jag tar med mig
+
+Inget speciellt
 
 <!--
   Lärandemål 7.
   Vad skulle du göra likadant i nästa projekt? Vad skulle du göra annorlunda?
   Vad har du lärt dig om dig själv som utvecklare i ett team?
 -->
-
-
