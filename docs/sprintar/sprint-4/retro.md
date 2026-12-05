@@ -47,4 +47,4 @@
 
 <!-- Om ni ändrar något: uppdatera dokumentet och skriv här vad och varför. -->
 
--
+- Inga ändringar.

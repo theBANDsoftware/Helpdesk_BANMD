@@ -65,9 +65,8 @@ Allt är granskat, mergat till `develop` och vidare till `main` (PR #67, fredag 
 
 ### Feedback
 
--
--
+- Frågan om S3-kompatibel molnlagring för bilagor hann inte tas upp närmare under reviewn. Lösningen enligt beslut 11 fanns redan på plats och behölls.
 
 ### Ändringar i backloggen
 
--
+- Inga ändringar efter reviewn.
