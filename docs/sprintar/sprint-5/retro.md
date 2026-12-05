@@ -1,73 +1,40 @@
 # Retrospektiv: sprint 5
 
-<!--
-  INSTRUKTION
-  Direkt efter reviewn, ungefär 15–20 minuter. Scrum Master leder.
-  1. Följ upp förra retrons åtgärder: blev de av? Hjälpte de?
-  2. Alla skriver tyst i 3 minuter: vad gick bra, vad gick mindre bra. Sedan går ni igenom det tillsammans.
-  3. Välj högst 2–3 åtgärder. Varje åtgärd ska vara konkret och ha en ansvarig.
-  4. Behöver Definition of Done eller gruppkontraktet ändras?
-  Retron handlar om HUR ni har jobbat, inte om vad ni byggt. Det tas på reviewn.
-  Skriv ärligt. Det här är bra underlag för er individuella reflektion.
--->
-
-**Datum:**
-**Deltagare:**
-**Leds av:**
+**Datum:** 2026-11-30
+**Deltagare:** Adli Anabtawi, Bleart Rama, David Andersson, Noah Fältman, Mustafa Samir
+**Leds av:** Bleart Rama (Scrum Master sprint 5)
 
 ## Förra retrons åtgärder
 
-> **Exempel:**
->
-> | Åtgärd | Blev den av? | Hjälpte den? |
-> |---|---|---|
-> | PR:er granskas inom 24 timmar | Ja, nästan alltid | Ja, mycket färre PR:er som låg och väntade |
-
 | Åtgärd | Blev den av? | Hjälpte den? |
 |---|---|---|
-| Styla medan man gör en komponent | | |
-| Se till att man har tagit bort onödig kod | | |
+| Styla medan man bygger en komponent | Ja | Ja, nya komponenter fick sin stil direkt och vi slapp en stor stylingrunda i slutet |
+| Ta bort onödig kod | Delvis | Delvis. Det finns fortfarande dubbel och oanvänd kod kvar, t.ex. `.pill-info` två gånger i `index.css` och `getMyTickets()` i `ticketsApi.ts` |
 
 ## Vad gick bra?
 
-> **Exempel:**
-> - Standupen tog aldrig mer än 10 minuter.
-> - Lina och Jonas parprogrammerade API-kopplingen och båda förstår den nu.
-
--
--
+- Alla 11 kort i sprinten blev klara.
+- TB-79 och TB-82, som rullade över från sprint 4, blev klara.
+- Inloggning med lösenord (TB-33) blev klar, trots att den var planerad till "Senare".
+- `develop` mergades till `main` i tid före reviewn.
 
 ## Vad gick mindre bra?
 
-> **Exempel:**
-> - PR:er låg ogranskade i upp till två dagar.
-> - Vi tog in för mycket. Två stories blev inte klara.
-> - Ingen visste att Amir satt fast med Docker förrän torsdag.
+- Inloggningen (TB-33) ersatte headern `X-User-Id` och krockade med nästan alla andra kort i sprinten.
+- Två personer skrev i samma fil i docs-branchen samtidigt, och branchen hette `Sprint-5-docs` på GitHub men `sprint-5-docs` lokalt. Det gav en merge-konflikt och förvirring.
+- Kort som legat länge i backloggen hade acceptanskriterier och anteckningar som inte stämde längre, t.ex. sidan "Mina tilldelade ärenden" som inte fanns och `getMyTickets()` som anropar en endpoint som inte finns.
+- Retron fylldes inte i direkt efter mötet utan i efterhand.
 
--
--
+## Åtgärder till nästa projekt
 
-## Åtgärder till nästa sprint
-
-<!-- Högst 2–3. Konkreta, med ansvarig. "Bli bättre på att kommunicera" är inte en åtgärd. -->
-
-> **Exempel:**
->
-> | Åtgärd | Ansvarig |
-> |---|---|
-> | PR:er granskas inom 24 timmar. | Amir påminner på standupen |
-> | Den som sitter fast mer än en timme säger till i Discord. | Alla |
-> | Vi tar in en story mindre än förra sprinten. | Sara (PO) |
+Sprint 5 var den sista sprinten, så åtgärderna gäller nästa projekt.
 
 | Åtgärd | Ansvarig |
 |---|---|
-| | |
-| | |
+| Läs igenom acceptanskriterier och anteckningar innan man börjar på ett kort, och uppdatera dem om de inte stämmer längre. | Den som tar kortet |
+| Stora ändringar som rör hela appen, som inloggning, görs i början av projektet eller av en sprint, och gruppen får veta det på standupen. | Product Owner |
+| Delade dokument skrivs i en gemensam branch med ett bestämt namn, och man kör `git pull` innan man börjar skriva. Retron fylls i under mötet. | Scrum Master |
 
 ## Ändringar i Definition of Done eller gruppkontrakt
 
-<!-- Om ni ändrar något: uppdatera dokumentet och skriv här vad och varför. -->
-
-> **Exempel:** Ny punkt i gruppkontraktet: "Pull requests granskas inom 24 timmar."
-
--
+- Inga ändringar. Det var sista sprinten.
