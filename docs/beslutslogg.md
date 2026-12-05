@@ -340,7 +340,7 @@ Kopiera den här för varje nytt beslut:
 
 **Beslut:** Databasen körs på Davids VPS. Vilken databas det är står i beslut 7.
 
-**Varför:** _[fyll i]_
+**Varför:** Det enklaste och mest effektiva alternativet då VPSen betalas för ändå.
 
 **Konsekvenser:**
 - Databasen är bara uppe när VPS:en är det, och David ansvarar för den. Backup behöver ordnas.

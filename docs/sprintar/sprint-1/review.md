@@ -1,6 +1,6 @@
 # Sprint review: sprint 1
 
-**Datum:** 2026-11-04
+**Datum:** 2026-11-02
 **Deltagare:** Mustafa Samir (PO), Adli Anabtawi (SM), David Andersson, Bleart Rama, Noah Fältman, läraren
 
 ## Del 1: Förberedelse
@@ -53,9 +53,8 @@ Känt fel: tilldelning till en användare som inte är IT-ansvarig ger HTTP 500 
 
 ### Feedback
 
--
--
+- Frågan om att lagra bilagor i S3-kompatibel molnlagring hann inte tas upp närmare under reviewn. Vi gick vidare med lösningen, som sedan beskrevs i beslut 11.
 
 ### Ändringar i backloggen
 
--
+- Inga ändringar efter reviewn.

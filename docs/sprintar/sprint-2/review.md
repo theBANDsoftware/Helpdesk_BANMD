@@ -1,6 +1,6 @@
 # Sprint review: sprint 2
 
-**Datum:** 2026-11-04
+**Datum:** 2026-11-09
 **Deltagare:** Mustafa Samir, Adli Anabtawi, David Andersson (SM), Bleart Rama, Noah Fältman (PO), läraren
 
 ## Del 1: Förberedelse

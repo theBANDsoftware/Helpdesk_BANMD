@@ -50,8 +50,8 @@ Utöver dessa blev planeringen av sprint 4 (TB-85) och en mergefix (TB-86) klara
 
 | Issue | Story                                                    | Varför inte klar    | Vad händer med den?                                  |
 | ----- | -------------------------------------------------------- | ------------------- | ---------------------------------------------------- |
-| TB-79 | Se vilka ärenden som har ett nytt svar från anmälaren    | _[fyll i: varför?]_ | _[fyll i: sprint 5 eller tillbaka till backloggen?]_ |
-| TB-82 | Se mina liknande öppna ärenden när jag skriver en rubrik | _[fyll i: varför?]_ | _[fyll i: sprint 5 eller tillbaka till backloggen?]_ |
+| TB-79 | Se vilka ärenden som har ett nytt svar från anmälaren    | Hanns inte med under sprinten | Flyttas till sprint 5 |
+| TB-82 | Se mina liknande öppna ärenden när jag skriver en rubrik | Hanns inte med under sprinten | Flyttas till sprint 5 |
 
 ### Demoplan
 
@@ -77,11 +77,11 @@ Demot följer ett ärende hela vägen, från anmälan till lösning och tillbaka
 
 ### Feedback
 
--
--
+- Reviewn gav inga synpunkter som krävde ändringar i planeringen. Vi fortsatte enligt plan mot slutredovisningen.
 
 ### Ändringar i backloggen
 
 <!-- Nya stories, ändrad prioritet, stories som tagits bort. Länka issues. -->
 
--
+- TB-79 och TB-82 flyttas till sprint 5.
+- README och demoguide (TB-65) tas in i sprint 5 inför slutredovisningen.
