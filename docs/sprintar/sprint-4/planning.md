@@ -26,13 +26,15 @@ Ett ärende kan följas hela vägen från anmälan till dokumenterad lösning, o
 
 <!-- Är någon borta eller har mindre tid den här veckan? -->
 
-_[fyll i: är någon borta eller har mindre tid den här veckan?]_
+En medlem har en privat angelägenhet som gör att han inte kan närvara vid måndagens standup. Men alla är tillgängliga hela veckan för att slutföra sitt arbete. 
 
 ## Från förra retron
 
 <!-- Vilka åtgärder från förra retron tar vi med oss in i sprinten? -->
 
-- _[fyll i åtgärderna från retron för sprint 3]_
+- Var och en skriver sin egen rad direkt i Discord-tråden när standupen är slut. Scrum Master klistrar in dem i `standup.md` samma kväll. Ansvarig: alla, Scrum Master ansvarar för filen.
+- Retron hålls direkt efter reviewn, samma dag. Ansvarig: Scrum Master (Noah).
+- Tar någon över ett kort som ligger på en annan person, flyttas det i Jira direkt. Ansvarig: alla.
 - Från retron för sprint 2, gäller fortfarande: standupen loggas i `standup.md` direkt efter standupen, samma kväll. Ansvarig: Scrum Master (Noah).
 
 ## Valda stories
